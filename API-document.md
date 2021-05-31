@@ -16,7 +16,11 @@ password: password
 📤 Response
 - 200: OK
 
-- 201 & 401 & 501: err
+- 400: 'wrong token format or token is not sended.'
+
+- 403: 'err'
+
+- 500: 'err'
 
 
 ### `POST` Create 
@@ -25,7 +29,10 @@ password: password
 `http://localhost:5000/comments/create`
 
 📥 Request 
-
+```
+email: email,
+password: password
+```
 
 📤 Response
 - 201:OK 
@@ -45,7 +52,6 @@ password: password
 `http://localhost:5000/comments/delete`
 
 📥 Request
-- Body Parameter :  
 ```
 id: comments_id
 ```
